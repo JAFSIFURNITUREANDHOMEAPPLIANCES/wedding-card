@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Muhammed Sahir & Vakifa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="invitation-container">
+        <div class="card">
+            <div class="ornament top"></div>
+            
+            <header>
+                <p class="subtitle">SAVE THE DATE FOR THE WEDDING OF</p>
+                <h1 class="groom">Muhammed Sahir</h1>
+                <div class="ampersand">&</div>
+                <h1 class="bride">Vakifa</h1>
+            </header>
+
+            <div class="divider">
+                <span></span>
+                <i class="icon">❦</i>
+                <span></span>
+            </div>
+
+            <section class="details">
+                <div class="date-time">
+                    <p class="day">MONDAY</p>
+                    <div class="date-box">
+                        <span class="month">APRIL</span>
+                        <span class="day-num">27</span>
+                        <span class="year">2026</span>
+                    </div>
+                </div>
+
+                <div class="venue">
+                    <p class="at">AT</p>
+                    <h2 class="place">AKBER AUDITORIUM</h2>
+                    <p class="location">KODINHI, FAROOK NAGAR</p>
+                </div>
+            </section>
+
+            <div class="ornament bottom"></div>
+            
+            </div>
+    </div>
+    
+    <div class="actions">
+        <div class="preview-container">
+            <img src="Wedding_Invitation.png" alt="Wedding Invitation Preview" class="full-photo-preview">
+        </div>
+        <a href="Wedding_Invitation.png" download="Wedding_Invitation.png" class="download-btn">
+            <span class="btn-icon">⬇</span>
+            <span class="btn-text">Download Full Invitation</span>
+        </a>
+    </div>
+    
+    <script>
+        // Simple animation on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const card = document.querySelector('.card');
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                card.style.transition = 'opacity 1.5s ease, transform 1.5s ease';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
